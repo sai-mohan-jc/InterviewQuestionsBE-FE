@@ -29,4 +29,14 @@ public class AuditWebClientController {
 
         return auditService.sendAuditNotification();
     }
+    
+    @GetMapping("/send-message")
+    public String sendMessage() {
+
+
+        return "Just Message";
+    }
+    
+    
+    
 }
